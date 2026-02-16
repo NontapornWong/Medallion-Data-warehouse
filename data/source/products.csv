@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price
+101,Wireless Mouse,Electronics,95.63
+102,Mechanical Keyboard,Electronics,148.21
+103,USB-C Hub,Electronics,101.56
+104,Monitor Stand,Electronics,11.1
+105,Webcam,Electronics,124.39
+106,Bluetooth Speaker,Electronics,51.91
+107,Running Shoes,Apparel,102.87
+108,Cotton T-Shirt,Apparel,141.45
+109,Denim Jeans,Apparel,28.8
+110,Winter Jacket,Apparel,26.16
+111,Baseball Cap,Apparel,24.99
+112,Wool Socks,Apparel,87.45
+113,Coffee Beans 1kg,Grocery,48.13
+114,Olive Oil 500ml,Grocery,94.68
+115,Protein Bars 12pk,Grocery,110.47
+116,Green Tea Box,Grocery,38.5
+117,Dark Chocolate,Grocery,98.79
+118,Almonds 500g,Grocery,46.96
+119,Yoga Mat,Sports,78.39
+120,Resistance Bands,Sports,136.75
+121,Water Bottle,Sports,128.45
+122,Jump Rope,Sports,22.92
+123,Foam Roller,Sports,69.3
+124,Gym Gloves,Sports,48.74
+125,Desk Lamp,Home,10.5
+126,Plant Pot,Home,117.96
+127,Throw Pillow,Home,99.2
+128,Wall Clock,Home,46.67
+129,Candle Set,Home,113.77
+130,Bookend,Home,87.24

@@ -1,0 +1,101 @@
+customer_id,name,email,country,created_at
+1,Maria Thongkham,user1@example.com,TH,2025-05-21
+2,Aisyah Hassan,user2@example.com,SG,2025-02-22
+3,Jose Garcia,user3@example.com,LA,2025-02-14
+4,Siti Ng,user4@example.com,TH,2025-01-16
+5,Anong Ibrahim,user5@example.com,ID,2025-09-16
+6,Budi Madeejareonporn,user6@example.com,LA,2025-04-12
+7,Carlo Santos,user7@example.com,LA,2025-08-03
+8,Aisyah Ong,user8@example.com,BN,2025-05-23
+9,Linh Pham,user9@example.com,TH,2025-03-23
+10,Carlo Ng,user10@example.com,VN,2025-05-23
+11,Siriwan Ibrahim,user11@example.com,VN,2025-02-22
+12,Anong Wong,user12@example.com,MY,2025-07-03
+13,Hoa Lim,user13@example.com,BN,2025-05-16
+14,Linh Srisai,user14@example.com,KH,2025-10-02
+15,Prawit Hoang,user15@example.com,MM,2025-02-10
+16,Agus Ismail,user16@example.com,BN,2025-07-05
+17,Siti Ibrahim,user17@example.com,MY,2025-01-24
+18,Jose Hassan,user18@example.com,PH,2025-02-10
+19,Hoa Hassan,user19@example.com,MY,2025-07-14
+20,Hafiz Ong,,VN,2025-03-25
+21,Mei Ling Lim,user21@example.com,ID,2025-05-17
+22,Carlo Hoang,user22@example.com,MY,2025-03-29
+23,Agus Garcia,user23@example.com,ID,2025-03-25
+24,Li Wei Wong,user24@example.com,PH,2025-10-13
+25,Aisyah Cruz,user25@example.com,VN,2025-01-29
+26,Aisyah Tran,user26@example.com,TH,2025-06-11
+27,Jun Hao Rahman,user27@example.com,MY,2025-04-19
+28,Lan Kusuma,user28@example.com,VN,2025-04-19
+29,Maria Suryadi,user29@example.com,MM,2025-08-23
+30,Siriwan Rahman,user30@example.com,SG,2025-05-07
+31,Ana Setiawan,user31@example.com,LA,2025-05-15
+32,Ana Kusuma,user32@example.com,MM,2025-10-26
+33,Jun Hao Lim,user33@example.com,ID,2025-03-12
+34,Dewi Suryadi,user34@example.com,MY,2025-01-25
+35,Hoa Thongkham,user35@example.com,SG,2025-03-23
+36,Linh Cruz,user36@example.com,MM,2025-02-02
+37,Jun Hao Wong,user37@example.com,BN,2025-08-28
+38,Dewi Rahman,user38@example.com,LA,2025-01-06
+39,Jose Garcia,user39@example.com,MY,2025-10-02
+40,Miguel Rahman,,VN,2025-02-27
+41,Farah Ng,user41@example.com,SG,2025-08-21
+42,Somchai Garcia,user42@example.com,PH,2025-09-14
+43,Miguel Abdullah,user43@example.com,LA,2025-02-24
+44,Hoa Santos,user44@example.com,PH,2025-09-17
+45,Budi Ibrahim,user45@example.com,SG,2025-07-11
+46,Miguel Abdullah,user46@example.com,LA,2025-09-29
+47,Lan Madeejareonporn,user47@example.com,BN,2025-06-15
+48,Rizal Madeejareonporn,user48@example.com,MY,2025-07-05
+49,Tuan Tran,user49@example.com,PH,2025-05-03
+50,Nattaporn Hassan,user50@example.com,BN,2025-02-10
+51,Anong Garcia,user51@example.com,KH,2025-02-05
+52,Miguel Setiawan,user52@example.com,SG,2025-03-07
+53,Jose Suryadi,user53@example.com,LA,2025-03-26
+54,Hafiz Wibowo,user54@example.com,BN,2025-08-05
+55,Nurul Hoang,user55@example.com,LA,2025-04-13
+56,Carlo Ismail,user56@example.com,MM,2025-07-11
+57,Li Wei Le,user57@example.com,LA,2025-08-20
+58,Prawit Hassan,user58@example.com,ID,2025-02-02
+59,Wei Lun Madeejareonporn,user59@example.com,BN,2025-10-11
+60,Aisyah Kusuma,,ID,2025-01-04
+61,Anong Reyes,user61@example.com,TH,2025-04-28
+62,Anong Le,user62@example.com,TH,2025-06-19
+63,Anong Wibowo,user63@example.com,ID,2025-05-23
+64,Jose Suryadi,user64@example.com,ID,2025-10-04
+65,Siriwan Garcia,user65@example.com,BN,2025-10-23
+66,Rizal Hassan,user66@example.com,KH,2025-07-28
+67,Nurul Thongkham,user67@example.com,MY,2025-08-09
+68,Mei Ling Ng,user68@example.com,MM,2025-08-28
+69,Hoa Garcia,user69@example.com,TH,2025-02-20
+70,Nattaporn Wong,user70@example.com,VN,2025-02-25
+71,Aisyah Ibrahim,user71@example.com,ID,2025-10-02
+72,Li Wei Jeerapirotkul,user72@example.com,MM,2025-04-04
+73,Hafiz Ong,user73@example.com,ID,2025-02-08
+74,Li Wei Nguyen,user74@example.com,LA,2025-02-20
+75,Nattaporn Santos,user75@example.com,LA,2025-01-08
+76,Anong Hoang,user76@example.com,ID,2025-03-27
+77,Xiu Ying Suryadi,user77@example.com,KH,2025-04-20
+78,Hoa Wong,user78@example.com,TH,2025-03-26
+79,Jun Hao Madeejareonporn,user79@example.com,MM,2025-05-16
+80,Lan Nguyen,,KH,2025-05-27
+81,Xiu Ying Reyes,user81@example.com,LA,2025-09-07
+82,Siriwan Ibrahim,user82@example.com,PH,2025-04-22
+83,Nattaporn Kusuma,user83@example.com,LA,2025-02-01
+84,Ana Tan,user84@example.com,TH,2025-01-26
+85,Siti Suryadi,user85@example.com,LA,2025-09-29
+86,Tanakorn Srisai,user86@example.com,LA,2025-02-11
+87,Hoa Abdullah,user87@example.com,MY,2025-02-04
+88,Jose Pham,user88@example.com,ID,2025-07-26
+89,Prawit Le,user89@example.com,BN,2025-05-07
+90,Siti Pratama,user90@example.com,TH,2025-02-11
+91,Xiu Ying Cruz,user91@example.com,BN,2025-10-17
+92,Dewi Tan,user92@example.com,PH,2025-04-15
+93,Jose Reyes,user93@example.com,VN,2025-05-03
+94,Hafiz Wong,user94@example.com,SG,2025-06-03
+95,Li Wei Tan,user95@example.com,MY,2025-01-05
+96,Li Wei Pratama,user96@example.com,BN,2025-02-21
+97,Anong Setiawan,user97@example.com,ID,2025-09-17
+98,Hafiz Jeerapirotkul,user98@example.com,VN,2025-02-05
+99,Tuan Hassan,user99@example.com,VN,2025-05-26
+100,Tanakorn Ong,,LA,2025-06-04
